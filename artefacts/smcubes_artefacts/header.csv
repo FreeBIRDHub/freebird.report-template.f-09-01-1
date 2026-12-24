@@ -1,0 +1,43 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_09.01.1_X0009,F_09.01.1,X,0009,Nominal amount of off-balance sheet commitments under IFRS 9 impairment,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0010,F_09.01.1,X,0010,Instruments without significant increase in credit risk since initial recognition (Stage 1),2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0020,F_09.01.1,X,0020,"Instruments with significant increase in credit risk since initial recognition but not credit-impaired (Stage 2)
+(Stage 2)",2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0030,F_09.01.1,X,0030,Credit-impaired instruments (Stage 3),2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0035,F_09.01.1,X,0035,Purchased or originated credit-impaired instruments,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0039,F_09.01.1,X,0039,Provisions on off-balance sheet commitments under IFRS 9 impairment,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0040,F_09.01.1,X,0040,Instruments without significant increase in credit risk since initial recognition (Stage 1),2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0050,F_09.01.1,X,0050,"Instruments with significant increase in credit risk since initial recognition but not credit-impaired (Stage 2)
+(Stage 2)",2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0060,F_09.01.1,X,0060,Credit-impaired instruments (Stage 3),2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0065,F_09.01.1,X,0065,Purchased or originated credit-impaired instruments,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0099,F_09.01.1,X,0099,Other commitments measured under IAS 37 and financial guarantees measured under IFRS 4,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0100,F_09.01.1,X,0100,Nominal amount,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0110,F_09.01.1,X,0110,Provision,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0119,F_09.01.1,X,0119,Commitments and guarantees measured at fair value,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0120,F_09.01.1,X,0120,Nominal amount,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_X0130,F_09.01.1,X,0130,Accumulated negatives change in fair value due to credit risk on non-performing commitments,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0010,F_09.01.1,Y,0010,Loan commitments given,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0021,F_09.01.1,Y,0021,of which: non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0030,F_09.01.1,Y,0030,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0040,F_09.01.1,Y,0040,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0050,F_09.01.1,Y,0050,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0060,F_09.01.1,Y,0060,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0070,F_09.01.1,Y,0070,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0080,F_09.01.1,Y,0080,Households,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0090,F_09.01.1,Y,0090,Financial guarantees given,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0101,F_09.01.1,Y,0101,of which: non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0110,F_09.01.1,Y,0110,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0120,F_09.01.1,Y,0120,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0130,F_09.01.1,Y,0130,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0140,F_09.01.1,Y,0140,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0150,F_09.01.1,Y,0150,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0160,F_09.01.1,Y,0160,Households,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0170,F_09.01.1,Y,0170,Other Commitments given,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0181,F_09.01.1,Y,0181,of which: non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0190,F_09.01.1,Y,0190,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0200,F_09.01.1,Y,0200,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0210,F_09.01.1,Y,0210,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0220,F_09.01.1,Y,0220,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0230,F_09.01.1,Y,0230,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_09.01.1_Y0240,F_09.01.1,Y,0240,Households,2026-03-01,9999-12-31
